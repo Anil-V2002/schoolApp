@@ -1,0 +1,48 @@
+{% extends 'layout.html' %}
+{% block title %}
+services
+{% endblock title %}
+{% block content %}
+<div id="techAccordion">
+  <!-- Button Group -->
+  <div class="d-flex gap-2 mb-3">
+    <button class="btn btn-warning text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#pythonCollapse" data-bs-parent="#techAccordion">
+      Python
+    </button>
+    <button class="btn btn-primary fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#mysqlCollapse" data-bs-parent="#techAccordion">
+      MySQL
+    </button>
+    <button class="btn btn-info text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#phpCollapse" data-bs-parent="#techAccordion">
+      PHP
+    </button>
+  </div>
+
+  <!-- Content Panels -->
+  <!-- Python Panel -->
+  <div class="collapse show mb-2" id="pythonCollapse">
+    <div class="card card-body border-warning">
+      <h5 class="card-title text-warning-emphasis">Python Programming</h5>
+      <p class="card-text">Python is a high-level, interpreted programming language known for its clear syntax and readability. It supports multiple programming paradigms, including object-oriented, imperative, and functional programming. It is widely used in data science, machine learning, web development (via Django and flask), and automation scripting.</p>
+    </div>
+  </div>
+
+  <!-- MySQL Panel -->
+  <div class="collapse mb-2" id="mysqlCollapse">
+    <div class="card card-body border-primary">
+      <h5 class="card-title text-primary">MySQL Database</h5>
+      <p class="card-text">MySQL is an open-source relational database management system (RDBMS) based on Structured Query Language (SQL). It is a central component of the widely-used LAMP web server application stack. MySQL is known for its speed, reliability, and flexibility, making it the top choice for storing data in modern web applications.</p>
+    </div>
+  </div>
+
+  <!-- PHP Panel -->
+  <div class="collapse mb-2" id="phpCollapse">
+    <div class="card card-body border-info">
+      <h5 class="card-title text-info">PHP Scripting</h5>
+      <p class="card-text">PHP (Hypertext Preprocessor) is a server-side scripting language designed specifically for web development. Code written in PHP is executed on the server, generating dynamic HTML content that is then sent to the client browser. It integrates seamlessly with databases like MySQL and powers major content management systems like WordPress.</p>
+    </div>
+  </div>
+</div>
+
+
+{% endblock content %}
+

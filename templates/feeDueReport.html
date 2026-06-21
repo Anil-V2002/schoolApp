@@ -1,0 +1,127 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator Layout (Table)</title>
+<style>
+  body {
+    background-color: #b2d5e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+
+  table {
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  /* Display area */
+  .display {
+    background-color: #1e1e1e;
+    color: #fff;
+    font-size: 40px;
+    text-align: right;
+    padding: 20px 10px;
+    height: 60px;
+  }
+
+  /* Button cells */
+  td {
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #ddd;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+
+  td:hover {
+    background-color: #f1f1f1;
+  }
+
+  /* Operator buttons */
+  .operator {
+    background-color: #f6f6f6;
+    font-weight: 500;
+  }
+
+  /* Equal button */
+  .equal {
+    background-color: #ff8b5c;
+    color: #fff;
+  }
+
+  /* AC button */
+  .ac {
+    background-color: #f6f6f6;
+    font-weight: 500;
+  }
+
+  /* 0 button spans two cells */
+  .zero {
+    width: 120px;
+  }
+
+</style>
+</head>
+<body>
+<h1>Fee Due Report</h1>
+<table>
+  <!-- Display -->
+  <tr>
+    <td colspan="4" class="display">0</td>
+  </tr>
+
+  <!-- First row -->
+  <tr>
+    <td class="operator">+</td>
+    <td class="operator">−</td>
+    <td class="operator">×</td>
+    <td class="operator">÷</td>
+  </tr>
+
+  <!-- Second row -->
+  <tr>
+    <td>7</td>
+    <td>8</td>
+    <td>9</td>
+    <td rowspan="4" class="equal">=</td>
+  </tr>
+
+  <!-- Third row -->
+  <tr>
+    <td>4</td>
+    <td>5</td>
+    <td>6</td>
+  </tr>
+
+  <!-- Fourth row -->
+  <tr>
+    <td>1</td>
+    <td>2</td>
+    <td>3</td>
+  </tr>
+
+  <!-- Fifth row -->
+  <tr>
+    <td colspan="2" class="zero">0</td>
+    <td>.</td>
+    <td class="ac">AC</td>
+  </tr>
+</table>
+
+</body>
+</html>
